@@ -1,0 +1,32 @@
+2026-02-27 04:28:51,907 - INFO - Job started
+2026-02-27 04:28:51,910 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 04:28:51,929 - ERROR - Error occurred: Missing required column: close
+2026-02-27 04:35:13,316 - INFO - Job started
+2026-02-27 04:35:13,317 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 04:35:13,322 - ERROR - Error occurred: Missing required column: close
+2026-02-27 04:35:25,280 - INFO - Job started
+2026-02-27 04:35:25,280 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 04:35:25,289 - ERROR - Error occurred: Missing required column: close
+2026-02-27 04:40:37,318 - INFO - Job started
+2026-02-27 04:40:37,318 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 04:40:37,336 - ERROR - Error occurred: Missing required column: close
+2026-02-27 04:40:45,404 - INFO - Job started
+2026-02-27 04:40:45,404 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 04:40:45,425 - ERROR - Error occurred: Missing required column: close
+2026-02-27 04:41:00,944 - INFO - Job started
+2026-02-27 04:41:00,944 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 04:41:00,960 - ERROR - Error occurred: Missing required column: close
+2026-02-27 04:54:41,058 - INFO - Job started
+2026-02-27 04:54:41,058 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-27 04:54:41,115 - INFO - Rows loaded: 10000
+2026-02-27 04:54:41,119 - INFO - Rolling mean computed
+2026-02-27 04:54:41,126 - INFO - Signal generated
+2026-02-27 04:54:41,129 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.4991), 'latency_ms': 70, 'seed': 42, 'status': 'success'}
+2026-02-27 04:54:41,129 - INFO - Job completed successfully
+2026-02-27 06:40:48,577 - INFO - Job started
+2026-02-27 06:40:48,587 - INFO - Config loaded successfully
+2026-02-27 06:40:48,597 - INFO - Dataset loaded successfully with 10000 rows
+2026-02-27 06:40:48,597 - INFO - Rolling mean computed
+2026-02-27 06:40:48,597 - INFO - Signal generated
+2026-02-27 06:40:48,597 - INFO - Metrics summary | rows_processed=9999, signal_rate=0.4991, latency_ms=22
+2026-02-27 06:40:48,597 - INFO - Job completed successfully
